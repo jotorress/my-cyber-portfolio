@@ -1,0 +1,229 @@
+{
+  "nav": {
+    "expertise": "Expertise",
+    "experience": "Experience",
+    "education": "Education",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "availability": "Available for CDI · Paris / Île-de-France",
+    "name": "Jonathan Torres Sarmiento",
+    "title": "Cybersecurity & AI Engineer · Security by Design & Agentic Systems",
+    "summary": "Dual-degree engineer (INSA Centre Val de Loire & UNAL) operating at the intersection of cybersecurity and artificial intelligence. From designing secure architectures (Zero Trust, IAM/RBAC, NIS2/ISO 27001) to building local multi-agent and LLM/RAG pipelines. Trilingual in English, French, and Spanish.",
+    "ctaProjects": "Featured Projects",
+    "ctaExperience": "View Experience",
+    "ctaContact": "Contact Me",
+    "ctaCv": "Download CV"
+  },
+  "expertise": {
+    "sectionLabel": "Capabilities",
+    "heading": "Core Expertise & Tech Stack",
+    "domains": [
+      {
+        "id": "security",
+        "title": "Security by Design & IAM",
+        "description": "Integrating Zero Trust, defense in depth, IAM/RBAC, and OWASP Top 10 controls across APIs and enterprise architectures.",
+        "highlights": ["Zero Trust", "IAM / RBAC", "OWASP Top 10"]
+      },
+      {
+        "id": "ai",
+        "title": "Data & Agentic AI",
+        "description": "Architecting local LLM, RAG, and Multi-Agent workflows with CrewAI, Ollama, Pydantic, and HuggingFace.",
+        "highlights": ["LLM / RAG", "Multi-Agent", "CrewAI · Ollama"]
+      },
+      {
+        "id": "cloud",
+        "title": "Cloud, DevSecOps & Infra",
+        "description": "Securing and automating infrastructure with AWS, GCP, Docker, Kubernetes, Linux hardening, Proxmox, and firewalling.",
+        "highlights": ["AWS · GCP", "Docker · K8s", "Linux Hardening"]
+      },
+      {
+        "id": "governance",
+        "title": "Governance & Compliance",
+        "description": "Regulatory alignment with ISO 27001, NIS2, GDPR, and EBIOS risk assessments using CISO Assistant.",
+        "highlights": ["ISO 27001", "NIS2 · GDPR", "EBIOS RM"]
+      },
+      {
+        "id": "ot",
+        "title": "OT/IT & Offensive Security",
+        "description": "Industrial network segmentation, Station Blanche deployment, sandboxing, and automated vulnerability evaluation.",
+        "highlights": ["OT/IT", "Station Blanche", "Sandboxing"]
+      }
+    ],
+    "stackHeading": "Technologies & Tools",
+    "stackCategories": [
+      {
+        "label": "AI & Data",
+        "items": ["Python", "PyTorch", "HuggingFace", "Ollama", "CrewAI", "Pydantic"]
+      },
+      {
+        "label": "Security & Infra",
+        "items": ["Linux", "Docker", "Kubernetes", "AWS", "GCP", "Proxmox"]
+      },
+      {
+        "label": "Web & Mobile",
+        "items": ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "React Native"]
+      }
+    ]
+  },
+  "experience": {
+    "sectionLabel": "Career Trajectory",
+    "heading": "Professional Experience",
+    "items": [
+      {
+        "logoId": "euroapi",
+        "role": "Cybersecurity Engineer",
+        "company": "EUROAPI",
+        "period": "Sept 2025 – Sept 2026",
+        "location": "France",
+        "achievements": [
+          "Security by Design & Architecture: Integrated security requirements from early design stages and contributed to technical architecture reviews.",
+          "Governance & Compliance (NIS2 / ISO 27001): Deployed and administered CISO Assistant to streamline risk analysis and regulatory tracking.",
+          "Defense in Depth (OT/IT): Automated deployment of USB decontamination stations (Station Blanche) and network compartmentalization.",
+          "Documentation & Awareness: Authored technical security standards and led stakeholder awareness workshops."
+        ]
+      },
+      {
+        "logoId": "powidian",
+        "role": "Systems & Automation Developer",
+        "company": "PowiDian Energy",
+        "period": "May 2025 – Sept 2025",
+        "location": "Tours, France",
+        "achievements": [
+          "Isolated Architecture (Sandboxing): Designed compartmentalized virtualized environments on embedded Linux for secure workload execution.",
+          "Hardening & Least Privilege: Hardened Linux services, managed secrets/permissions, and built POSIX shell/BusyBox automation scripts."
+        ]
+      },
+      {
+        "logoId": "enel",
+        "role": "Engineering Intern",
+        "company": "Enel Colombia",
+        "period": "Feb 2024 – Jul 2024",
+        "location": "Bogotá, Colombia",
+        "achievements": [
+          "Systems Engineering: Analyzed and optimized engineering workflows to improve operational efficiency across energy infrastructure projects.",
+          "Technical Documentation: Conducted architecture research to support systems integration."
+        ]
+      },
+      {
+        "logoId": "unal",
+        "role": "System Engineering Intern (AI/Data)",
+        "company": "Universidad Nacional de Colombia",
+        "period": "Aug 2023 – Feb 2024",
+        "location": "Bogotá, Colombia",
+        "achievements": [
+          "HORUS UNAL Project: Extracted, processed, and visualized scientific datasets using Python, Django, and Docker.",
+          "AI Integration: Trained machine learning models to classify and analyze academic publications."
+        ]
+      },
+      {
+        "logoId": "siigo",
+        "role": "Front-end Developer",
+        "company": "Siigo",
+        "period": "Feb 2023 – Jul 2023",
+        "location": "Bogotá, Colombia",
+        "achievements": [
+          "Modular Interfaces: Built React micro-frontends within a Dockerized environment for enterprise SaaS applications.",
+          "Quality Assurance: Integrated unit testing achieving 90% functional coverage via SonarQube."
+        ]
+      }
+    ]
+  },
+  "education": {
+    "sectionLabel": "Academic Background",
+    "heading": "Education & Languages",
+    "degrees": [
+      {
+        "logoId": "insa-cvl",
+        "institution": "INSA Centre Val de Loire",
+        "location": "Bourges, France",
+        "degree": "Diplôme d'ingénieur (Bac+5) in Security and Computer Technologies",
+        "specialization": "Software Architecture & Security / Big Data & Artificial Intelligence",
+        "period": "Graduated September 2026"
+      },
+      {
+        "logoId": "unal",
+        "institution": "Universidad Nacional de Colombia",
+        "location": "Bogotá, Colombia",
+        "degree": "Systems and Computing Engineering (Double Degree Program with INSA)",
+        "specialization": "Equivalency approved in November 2026",
+        "period": "2018 – 2026"
+      }
+    ],
+    "languagesTitle": "Languages",
+    "languages": [
+      { "name": "Spanish", "level": "Native" },
+      { "name": "French", "level": "DELF B2" },
+      { "name": "English", "level": "IELTS & TOEIC" }
+    ]
+  },
+  "projects": {
+    "sectionLabel": "Engineering Work",
+    "heading": "Featured Projects",
+    "viewGithub": "View on GitHub",
+    "items": [
+      {
+        "title": "iSecure — Multi-Agent Cyber Simulation & Evaluation",
+        "category": "Agentic AI & Security",
+        "stack": ["Python", "CrewAI", "Ollama", "Pydantic"],
+        "period": "2026 – Present",
+        "description": "Autonomous multi-agent orchestration engine (Red / Blue / Evaluator) running local LLMs via Ollama with vector memory, strict Pydantic JSON validation, and token telemetry.",
+        "github": "https://github.com/jotorress/iSecure"
+      },
+      {
+        "title": "OMEGA — Nmap Vulnerability Scan Classification",
+        "category": "ML & Cybersecurity",
+        "stack": ["Python", "TF-IDF", "LinearSVC"],
+        "period": "Jan 2026",
+        "description": "Text classification pipeline for Nmap vulnerability scans using TF-IDF (FeatureUnion) and LinearSVC, achieving an F1-score of 0.9938.",
+        "github": "https://github.com/jotorress"
+      },
+      {
+        "title": "Transformers from Scratch",
+        "category": "Deep Learning",
+        "stack": ["PyTorch", "HuggingFace", "Python"],
+        "period": "Open Source",
+        "description": "From-scratch PyTorch implementation of the Transformer architecture (Attention Is All You Need) trained for FR-EN neural machine translation on WMT14 using t5-small tokenization and custom Multi-Head Attention.",
+        "github": "https://github.com/jotorress/Transformers"
+      },
+      {
+        "title": "Secure Application Architecture & IAM / RBAC",
+        "category": "AppSec & Full-Stack",
+        "stack": ["React", "Node.js", "PostgreSQL", "OWASP Top 10"],
+        "period": "2026",
+        "description": "Full-stack web architecture implementing fine-grained Role-Based Access Control (RBAC), hardened authentication flows, and a complete OWASP Top 10 security audit.",
+        "github": "https://github.com/jotorress/cv-platform"
+      },
+      {
+        "title": "LLM Fine-Tuning & Robustness Evaluation",
+        "category": "AI & NLP",
+        "stack": ["HuggingFace", "Python", "PyTorch", "LLaMA"],
+        "period": "2024",
+        "description": "Domain adaptation of open-weight language models (LLaMA) using Transformers and automated evaluation protocols for output reliability.",
+        "github": "https://github.com/jotorress"
+      },
+      {
+        "title": "iVideo Pro — High-Res Video & AI Upscaling Studio",
+        "category": "Desktop & AI",
+        "stack": ["Python", "FFmpeg", "OpenCV", "AI Upscaling"],
+        "period": "Desktop App",
+        "description": "Python desktop application for high-resolution video downloading (up to 4K/8K), frame-by-frame inspection, HD/MP4 clip export, animated GIFs, and lossless wallpaper generation with optional AI upscaling.",
+        "github": "https://github.com/jotorress/iVideo"
+      },
+      {
+        "title": "iGym — Workout & Muscle Anatomy Tracker",
+        "category": "Mobile App",
+        "stack": ["React Native", "TypeScript", "Expo", "Supabase"],
+        "period": "Mobile App",
+        "description": "Minimalist mobile application for workout tracking and muscle anatomy visualization built with React Native, TypeScript, Expo, and Supabase.",
+        "github": "https://github.com/jotorress"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Let's Connect",
+    "description": "Currently open to Cybersecurity & AI Engineering opportunities (CDI) in Paris / Île-de-France. Whether you have a role in mind or want to discuss Security by Design and agentic architectures, feel free to reach out.",
+    "footer": "Jonathan Torres Sarmiento. Built with Next.js & Tailwind CSS."
+  }
+}
