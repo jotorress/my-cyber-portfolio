@@ -11,6 +11,7 @@ import {
 import { FolderGit2, ExternalLink } from "lucide-react";
 import { useTranslation } from "@/lib/i18n";
 import { TechIcon } from "@/components/TechIcons";
+import { ProjectVisual } from "@/components/ProjectVisual";
 import { Reveal } from "@/components/Reveal";
 import { SpotlightCard } from "@/components/SpotlightCard";
 
@@ -157,6 +158,8 @@ export function ProjectsSection() {
                       {project.period}
                     </span>
                   </div>
+
+                  <ProjectVisual title={project.title} />
 
                   <h4 className="text-lg font-bold text-gray-100 mb-3 leading-snug">
                     {project.title}
